@@ -90,7 +90,7 @@ msgstr "Exportuje záznamy do súboru"
 # tooltip
 #: data/gl-eventtoolbar.ui:49
 msgid "Choose the boot from which to view logs"
-msgstr "Vyberte spustenie systému, pre ktoré chcete vidieť záznamy"
+msgstr "Vyberte spustenie systému, ktorého záznamy chcete zobraziť"
 
 # tooltip
 #: data/gl-eventtoolbar.ui:59
@@ -145,7 +145,7 @@ msgstr "hľadať záznamy"
 # tooltip
 #: data/gl-eventviewlist.ui:35
 msgid "Select journal field and timestamp range filtering options"
-msgstr "Vyberie voľby filtrovania podľa poľa žurnálu a časových značiek"
+msgstr "Vyberie možnosti filtrovania záznamov podľa poľa žurnálu a časového rozsahu"
 
 # tooltip
 #: data/gl-searchpopover.ui:27
@@ -229,7 +229,7 @@ msgstr "Vybrať počiatočný dátum…"
 
 #: data/gl-searchpopover.ui:384 data/gl-searchpopover.ui:626
 msgid "22 January 2016 or 1/22/2016"
-msgstr "22. január 2016 alebo 22.1.2016"
+msgstr "22. januára 2016 alebo 22. 1. 2016"
 
 # tooltip
 #: data/gl-searchpopover.ui:423
@@ -296,7 +296,7 @@ msgstr "Názov procesu"
 
 #: data/gl-searchpopover.ui:877
 msgid "Systemd Unit"
-msgstr "Jednotka systém Systemd"
+msgstr "Jednotka systemd"
 
 #: data/gl-searchpopover.ui:892
 msgid "Executable Path"
@@ -437,7 +437,8 @@ msgstr ""
 msgid "Main Window"
 msgstr "Hlavné okno"
 
-#: data/org.gnome.Logs.metainfo.xml.in:73 src/gl-application.c:141
+#: data/org.gnome.Logs.metainfo.xml.in:73
+#: data/org.gnome.Logs.metainfo.xml.in:75 src/gl-application.c:141
 msgid "The GNOME Project"
 msgstr "Projekt GNOME"
 
@@ -643,7 +644,7 @@ msgstr "%s – %s"
 # tooltip
 #: src/gl-window.c:172
 msgid "Export Failed"
-msgstr "Export zlyhal"
+msgstr "Exportovanie zlyhalo"
 
 #: src/gl-window.c:173
 msgid "Unable to export log messages to a file"
