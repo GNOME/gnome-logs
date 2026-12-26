@@ -2,21 +2,21 @@
 # Copyright (C) 2026 gnome-disk-utility's COPYRIGHT HOLDER
 # This file is distributed under the same license as the gnome-disk-utility package.
 # Nicat Xalid <nicat.m@pm.me>, 2026.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-disk-utility main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-logs/issues/\n"
 "POT-Creation-Date: 2026-03-18 19:15+0000\n"
-"PO-Revision-Date: 2026-11-13 13:57+0400\n"
-"Last-Translator: \n"
-"Language-Team: Azerbaijani <Azerbaijani>\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.10\n"
 
 #: data/gl-categorylist.ui:12
 msgid "Important"
@@ -68,7 +68,7 @@ msgstr "_Klaviatura qısayolları"
 
 #: data/gl-eventtoolbar.ui:16
 msgid "_Help"
-msgstr "_Yardım"
+msgstr "_Kömək"
 
 #: data/gl-eventtoolbar.ui:20
 msgid "_About Logs"
@@ -88,7 +88,7 @@ msgstr "Jurnal qeydlərinin göstəriləcəyi önyükləməni seçin"
 
 #: data/gl-eventtoolbar.ui:59
 msgid "Search all the logs of the current category"
-msgstr "Hazırki kateqoriyanın bütün qeydlərini axtar"
+msgstr "Cari kateqoriyanın bütün qeydlərini axtar"
 
 #: data/gl-eventviewdetail.ui:23
 msgid "Sender"
@@ -104,11 +104,11 @@ msgstr "Mesaj"
 
 #: data/gl-eventviewdetail.ui:112 data/gl-searchpopover.ui:887
 msgid "Audit Session"
-msgstr "Audit oturumu"
+msgstr "Audit seansı"
 
 #: data/gl-eventviewdetail.ui:141 data/gl-searchpopover.ui:882
 msgid "Kernel Device"
-msgstr "Kernel qurğusu"
+msgstr "Kernel cihazı"
 
 #: data/gl-eventviewdetail.ui:169
 msgid "Priority"
@@ -172,10 +172,9 @@ msgstr "Jurnal qeydlərini bu tarixdən göstər…"
 msgid "Select Timestamp Range of the Log Entries to be shown"
 msgstr "Göstəriləcək qeyd daxiletmələrinin zaman möhürü aralığını seçin"
 
-#: data/gl-searchpopover.ui:188 data/gl-searchpopover.ui:906
-#: src/gl-searchpopover.c:1306
+#: data/gl-searchpopover.ui:188 data/gl-searchpopover.ui:906 src/gl-searchpopover.c:1306
 msgid "Current Boot"
-msgstr "Hazırki önyükləmə"
+msgstr "Cari önyükləmə"
 
 #: data/gl-searchpopover.ui:255
 msgid "Search Type"
@@ -287,7 +286,7 @@ msgstr "İcraolunabilən yol"
 
 #: data/gl-searchpopover.ui:911
 msgid "Previous Boot"
-msgstr "Öncəki önyükləmə"
+msgstr "Əvvəlki önyükləmə"
 
 #: data/gl-searchpopover.ui:920
 msgid "Today"
@@ -311,7 +310,7 @@ msgstr "Fərdi aralıq seç…"
 
 #: data/gl-window.ui:30
 msgid "Help"
-msgstr "Yardım"
+msgstr "Kömək"
 
 #: data/gl-window.ui:37
 msgid "Ignore"
@@ -335,7 +334,7 @@ msgstr "Pəncərəni bağla"
 #: data/help-overlay.ui:24
 msgctxt "shortcut window"
 msgid "Show help"
-msgstr "\"Yardım\"ı göstər"
+msgstr "Köməyi göstər"
 
 #: data/help-overlay.ui:30
 msgctxt "shortcut window"
@@ -357,8 +356,7 @@ msgctxt "shortcut window"
 msgid "Export logs to a file"
 msgstr "Jurnal qeydlərini fayla ixrac et"
 
-#: data/org.gnome.Logs.desktop.in:2 data/org.gnome.Logs.metainfo.xml.in:7
-#: src/gl-application.c:139 src/gl-eventtoolbar.c:143
+#: data/org.gnome.Logs.desktop.in:2 data/org.gnome.Logs.metainfo.xml.in:7 src/gl-application.c:139 src/gl-eventtoolbar.c:143
 msgid "Logs"
 msgstr "Jurnal qeydləri"
 
@@ -380,13 +378,8 @@ msgid "Ignore warning"
 msgstr "Xəbərdarlığı görməzdən gəl"
 
 #: data/org.gnome.Logs.gschema.xml:6
-msgid ""
-"Whether to ignore the warning that says you don’t have sufficient permission "
-"to view logs. If ignored, the warning won’t show up again."
-msgstr ""
-"Jurnal qeydlərinə baxmaq üçün kifayət qədər icazəniz olmadığını bildirən "
-"xəbərdarlığa məhəl qoyulub-qoyulmayacağı. Nəzərə alınmasa, xəbərdarlıq bir "
-"daha göstərilməyəcək."
+msgid "Whether to ignore the warning that says you don’t have sufficient permission to view logs. If ignored, the warning won’t show up again."
+msgstr "Jurnal qeydlərinə baxmaq üçün kifayət qədər icazəniz olmadığını bildirən xəbərdarlığa məhəl qoyulub-qoyulmayacağı. Nəzərə alınmasa, xəbərdarlıq bir daha göstərilməyəcək."
 
 #: data/org.gnome.Logs.gschema.xml:10
 msgid "How to sort list rows in the event view list"
@@ -394,43 +387,32 @@ msgstr "Hadisə görünüşü siyahısında siyahı sətirlərinin necə çeşid
 
 #: data/org.gnome.Logs.gschema.xml:11
 msgid "Sort list rows in ascending or descending order for the selected type"
-msgstr ""
-"Seçilmiş növ üçün siyahı sıralarını artan və ya azalan sıra ilə çeşidlə"
+msgstr "Seçilmiş növ üçün siyahı sıralarını artan və ya azalan sıra ilə çeşidlə"
 
 #: data/org.gnome.Logs.metainfo.xml.in:10
-msgid ""
-"Logs shows events from the systemd journal, and sorts them into categories, "
-"such as hardware and applications."
-msgstr ""
-"Jurnal qeydləri sistem jurnalındakı hadisələri göstərir və onları avadanlıq "
-"və tətbiqlər kimi kateqoriyalara ayırır."
+msgid "Logs shows events from the systemd journal, and sorts them into categories, such as hardware and applications."
+msgstr "Jurnal qeydləri sistem jurnalındakı hadisələri göstərir və onları avadanlıq və tətbiqlər kimi kateqoriyalara ayırır."
 
 #: data/org.gnome.Logs.metainfo.xml.in:12
-msgid ""
-"Using Logs you can search your logs by typing a search term, and view "
-"detailed information about each event by clicking on it."
-msgstr ""
-"Jurnal qeydlərini istifadə edərək axtarış sözünü yazmaqla qeydlərinizi "
-"axtara və üzərinə klikləməklə hər bir hadisə haqqında ətraflı məlumata baxa "
-"bilərsiniz."
+msgid "Using Logs you can search your logs by typing a search term, and view detailed information about each event by clicking on it."
+msgstr "Jurnal qeydlərini istifadə edərək axtarış sözünü yazmaqla qeydlərinizi axtara və üzərinə klikləməklə hər bir hadisə haqqında ətraflı məlumata baxa bilərsiniz."
 
 #: data/org.gnome.Logs.metainfo.xml.in:18
 msgid "Main Window"
 msgstr "Əsas pəncərə"
 
-#: data/org.gnome.Logs.metainfo.xml.in:73
-#: data/org.gnome.Logs.metainfo.xml.in:75 src/gl-application.c:141
+#: data/org.gnome.Logs.metainfo.xml.in:73 data/org.gnome.Logs.metainfo.xml.in:75 src/gl-application.c:141
 msgid "The GNOME Project"
 msgstr "GNOME layihəsi"
 
 #: src/gl-application.c:82 src/gl-window.c:285
 msgid "Failed To Open Help"
-msgstr "\"Yardım\" açıla bilmədi"
+msgstr "Kömək açıla bilmədi"
 
 #: src/gl-application.c:85 src/gl-window.c:288
 #, c-format
 msgid "Failed to open the given help URI: %s"
-msgstr "Verilmiş yardım URI-ı açıla bilmədi: %s"
+msgstr "Verilmiş kömək URI-si açıla bilmədi: %s"
 
 #: src/gl-application.c:88 src/gl-window.c:175 src/gl-window.c:291
 msgid "_Close"
@@ -644,508 +626,3 @@ msgstr "İstifadəçi qeydləri oxuna bilmir"
 #: src/gl-window.c:501
 msgid "No logs available"
 msgstr "Jurnal qeydi mövcud deyil"
-
-#~ msgid "Disk Image Mounter"
-#~ msgstr "Disk təsviri birləşdiricisi"
-
-#~ msgid "Disks"
-#~ msgstr "Disklər"
-
-#~ msgid "Restore disk image"
-#~ msgstr "Disk təsvirini bərpa et"
-
-#~ msgid "Current internal temperature of the drive"
-#~ msgstr "Sürücünün hazırki daxili temperaturu"
-
-#~ msgid "Current Pending Sector Count"
-#~ msgstr "Hazırki gözləyən sektor sayı"
-
-#~ msgid "OK"
-#~ msgstr "Oldu"
-
-#, c-format
-#~ msgid "%s ago"
-#~ msgstr "%s əvvəl"
-
-#~ msgid "DISK IS LIKELY TO FAIL SOON"
-#~ msgstr "DİSK TEZLİKLƏ SIRADAN ÇIXA BİLƏR"
-
-#~ msgid "Disk is OK"
-#~ msgstr "Disk qaydasındadır"
-
-#, c-format
-#~ msgid "%s (%s)"
-#~ msgstr "%s (%s)"
-
-#~ msgid "Online"
-#~ msgstr "Onlayn"
-
-#~ msgid "Offline"
-#~ msgstr "Oflayn"
-
-#~ msgid "Worst"
-#~ msgstr "Ən pis"
-
-#, c-format
-#~ msgid "%s — %s free (%.1f%% full)"
-#~ msgstr "%s — %s boş (%.1f%% dolu)"
-
-#~ msgid "Mount"
-#~ msgstr "Birləşdir"
-
-#~ msgid "Unlock"
-#~ msgstr "Kilidi aç"
-
-#~ msgid "Delete Partition?"
-#~ msgstr "Bölgü silinsin?"
-
-#~ msgid "Delete"
-#~ msgstr "Sil"
-
-#~ msgid "Check"
-#~ msgstr "Yoxla"
-
-#~ msgid "Repair successful"
-#~ msgstr "Bərpa uğurlu oldu"
-
-#~ msgid "Repair Filesystem?"
-#~ msgstr "Fayl sistemi bərpa edilsin?"
-
-#~ msgid "Repair"
-#~ msgstr "Bərpa"
-
-#, c-format
-#~ msgid "%s — %s"
-#~ msgstr "%s — %s"
-
-#, c-format
-#~ msgid "%s (%.1f%%)"
-#~ msgstr "%s (%.1f%%)"
-
-#~ msgid "Disk image read error"
-#~ msgstr "Disk təsviri oxunma xətası"
-
-#~ msgid "Retrieving DVD keys"
-#~ msgstr "DVD açarları gətirilir"
-
-#~ msgid "_Delete Disk Image File"
-#~ msgstr "Disk təsviri faylını _sil"
-
-#~ msgid "Creating Disk Image"
-#~ msgstr "Disk təsviri yaradılır"
-
-#~ msgid "Replace File?"
-#~ msgstr "Fayl əvəz edilsin?"
-
-#~ msgid "Replace"
-#~ msgstr "Əvəz et"
-
-#~ msgid "Linux Filesystem"
-#~ msgstr "Linux fayl sistemi"
-
-#~ msgid "No Filesystem"
-#~ msgstr "Fayl sistem yoxdur"
-
-#~ msgctxt "Password hint"
-#~ msgid "Try changing some letters and numbers."
-#~ msgstr "Bəzi hərf və rəqəmləri dəyişməyə çalışın."
-
-#~ msgctxt "Password hint"
-#~ msgid "Try changing the password a bit more."
-#~ msgstr "Şifrəni bir az dəyişməyə çalışın"
-
-#~ msgctxt "Password hint"
-#~ msgid "Try to avoid common words."
-#~ msgstr "Ümumişlək sözlərdən çəkinin."
-
-#~ msgctxt "Password hint"
-#~ msgid "Try to use more numbers."
-#~ msgstr "Daha çox nömrə istifadə etməyə çalışın."
-
-#~ msgctxt "Password hint"
-#~ msgid "Try to use more uppercase letters."
-#~ msgstr "Daha çox böyük hərflər istifadə etməyə çalışın."
-
-#~ msgctxt "Password hint"
-#~ msgid "Try to use more lowercase letters."
-#~ msgstr "Daha çox kiçik hərflərdən istifadə etməyə çalışın."
-
-#~ msgctxt "Password hint"
-#~ msgid "Try to avoid repeating the same character."
-#~ msgstr "Eyni simvolu təkrarlamamağa çalışın."
-
-#~ msgctxt "Password hint"
-#~ msgid "Try to avoid sequences like 1234 or abcd."
-#~ msgstr "1234 və ya abcd kimi ardıcıllıqlardan çəkinin."
-
-#~ msgctxt "standby-value"
-#~ msgid "Never"
-#~ msgstr "Heç vaxt"
-
-#~ msgid "Never"
-#~ msgstr "Heç vaxt"
-
-#~ msgid "5 minutes"
-#~ msgstr "5 dəqiqə"
-
-#~ msgid "10 minutes"
-#~ msgstr "10 dəqiqə"
-
-#~ msgid "15 minutes"
-#~ msgstr "15 dəqiqə"
-
-#~ msgid "3 hours"
-#~ msgstr "3 saaat"
-
-#~ msgid "Quiet (Slow)"
-#~ msgstr "Səssiz (yavaş)"
-
-#~ msgid "Loud (Fast)"
-#~ msgstr "Səs-küylü (sürətli)"
-
-#~ msgid "_Eject"
-#~ msgstr "_Çıxart"
-
-#~ msgid "_Power Off"
-#~ msgstr "_Söndür"
-
-#~ msgid "Will be created"
-#~ msgstr "Yaradılacaq"
-
-#~ msgid "None"
-#~ msgstr "Heç biri"
-
-#~ msgid "Will be deleted"
-#~ msgstr "Silinəcək"
-
-#~ msgid "Cre_ate"
-#~ msgstr "_Yarat"
-
-#~ msgid "N_ext"
-#~ msgstr "_Növbəti"
-
-#~ msgid "Create Partition"
-#~ msgstr "Bölgü yarat"
-
-#~ msgid "Custom Format"
-#~ msgstr "Fərdi şrift"
-
-#~ msgid "Queued"
-#~ msgstr "Növbədə"
-
-#~ msgid "Finished"
-#~ msgstr "Tamamlandı"
-
-#~ msgid "Disk Operation"
-#~ msgstr "Disk əməliyyatı"
-
-#~ msgid "Minimum Size"
-#~ msgstr "Minimum ölçü"
-
-#~ msgid "None Selected"
-#~ msgstr "Heç biri seçilməyib"
-
-#~ msgid "Not enough memory"
-#~ msgstr "Kifayət qədər yaddaş yoxdur"
-
-#~ msgid "Need more input"
-#~ msgstr "Daha çox daxiletmə tələb olunur"
-
-#~ msgid "Restoring Disk Image"
-#~ msgstr "Disk təsviri bərpa olunur"
-
-#~ msgid "Disk Images (*.img, *.img.xz, *.iso)"
-#~ msgstr "Disk təsvirləri (*.img, *.img.xz, *.iso)*.img, *.img.xz, *.iso)"
-
-#~ msgid "Disk Images (*.img, *.iso)"
-#~ msgstr "Disk təsvirləri (*.img, *.iso)"
-
-#, c-format
-#~ msgid "%d year"
-#~ msgid_plural "%d years"
-#~ msgstr[0] "%d il"
-#~ msgstr[1] "%d il"
-
-#, c-format
-#~ msgid "%d month"
-#~ msgid_plural "%d months"
-#~ msgstr[0] "%d ay"
-#~ msgstr[1] "%d ay"
-
-#, c-format
-#~ msgid "%d day"
-#~ msgid_plural "%d days"
-#~ msgstr[0] "%d gün"
-#~ msgstr[1] "%d gün"
-
-#, c-format
-#~ msgid "%d hour"
-#~ msgid_plural "%d hours"
-#~ msgstr[0] "%d saat"
-#~ msgstr[1] "%d saat"
-
-#, c-format
-#~ msgid "%d minute"
-#~ msgid_plural "%d minutes"
-#~ msgstr[0] "%d dəqiqə"
-#~ msgstr[1] "%d dəqiqə"
-
-#, c-format
-#~ msgid "%d second"
-#~ msgid_plural "%d seconds"
-#~ msgstr[0] "%d saniyə"
-#~ msgstr[1] "%d saniyə"
-
-#, c-format
-#~ msgid "%d milli-second"
-#~ msgid_plural "%d milli-seconds"
-#~ msgstr[0] "%d millisaniyə"
-#~ msgstr[1] "%d millisaniyə"
-
-#, c-format
-#~ msgctxt "duration-months-to-year"
-#~ msgid "%s and %s"
-#~ msgstr "%s və %s"
-
-#, c-format
-#~ msgctxt "duration-day-to-month"
-#~ msgid "%s and %s"
-#~ msgstr "%s və %s"
-
-#, c-format
-#~ msgctxt "duration-second-to-minute"
-#~ msgid "%s"
-#~ msgstr "%s"
-
-#, c-format
-#~ msgctxt "duration-zero-to-second"
-#~ msgid "%s"
-#~ msgstr "%s"
-
-#~ msgctxt "notify-smart"
-#~ msgid "Hard Disk Problems Detected"
-#~ msgstr "Sərt disk problemləri aşkar olundu"
-
-#~ msgid "Overall Assessment"
-#~ msgstr "Ümumi qiymətləndirmə"
-
-#~ msgid "Refresh"
-#~ msgstr "Yenilə"
-
-#~ msgid "_Disk Image File"
-#~ msgstr "_Disk təsvir faylı"
-
-#~ msgid "_Read-Only"
-#~ msgstr "_Yalnız oxumaq üçün"
-
-#~ msgid "Partition Options"
-#~ msgstr "Bölgü seçimləri"
-
-#~ msgid "Device ID"
-#~ msgstr "Qurğu ID-si"
-
-#~ msgid "Partition Type"
-#~ msgstr "Bölgü növü"
-
-#~ msgid "Edit"
-#~ msgstr "Redaktə"
-
-#~ msgid "Partition…"
-#~ msgstr "Bölgü…"
-
-#~ msgid "Filesystem…"
-#~ msgstr "Fayl sistemi…"
-
-#~ msgid "Mount Options…"
-#~ msgstr "Birləşdirmə seçimləri…"
-
-#~ msgid "Encryption Options…"
-#~ msgstr "Şifrələmə seçimləri…"
-
-#~ msgid "Delete…"
-#~ msgstr "Sil…"
-
-#~ msgid "Check Filesystem…"
-#~ msgstr "Fayl sistemini yoxla…"
-
-#~ msgid "Repair Filesystem…"
-#~ msgstr "Fayl sistemini bərpa et…"
-
-#~ msgid "Create Partition Image…"
-#~ msgstr "Bölgü təsviri yarat…"
-
-#~ msgid "Restore Partition Image…"
-#~ msgstr "Təsvir bölgüləməsini bərpa et…"
-
-#~ msgid "C_urrent Password"
-#~ msgstr "_Hazırki şifrə"
-
-#~ msgid "_New Password"
-#~ msgstr "_Yeni şifrə"
-
-#~ msgid "Warning: All the data on the volume will be lost"
-#~ msgstr "Xəbərdarlıq: Həcmdəki bütün məlumatlar silinəcək"
-
-#~ msgid "C_reate"
-#~ msgstr "Ya_rat"
-
-#~ msgid "_Name"
-#~ msgstr "_Ad"
-
-#~ msgid "_Overwrite Existing Data"
-#~ msgstr "Mövcud məlumatların ü_zərinə yaz"
-
-#~ msgid "Encrypts the volume using LUKS"
-#~ msgstr "LUKS istifadə edərək həcmi şifrələyir"
-
-#~ msgid "Partition Size"
-#~ msgstr "Bölgü ölçüsü"
-
-#~ msgid "MB"
-#~ msgstr "MB"
-
-#~ msgid "GB"
-#~ msgstr "GB"
-
-#~ msgid "TiB"
-#~ msgstr "TiB"
-
-#~ msgid "Password"
-#~ msgstr "Şifrə"
-
-#~ msgid "Drive Settings"
-#~ msgstr "Sürücü ayarları"
-
-#~ msgid "Enable Write Cache"
-#~ msgstr "Keşə yazmanı aç"
-
-#~ msgid "Drive Information"
-#~ msgstr "Sürücü məlumatları"
-
-#~ msgid "Drive Options"
-#~ msgstr "Sürücü seçimləri"
-
-#~ msgid "Create Disk Image…"
-#~ msgstr "Disk təsviri yarat…"
-
-#~ msgid "Restore Disk Image…"
-#~ msgstr "Disk təsvirini bərpa et…"
-
-#~ msgid "Drive Settings…"
-#~ msgstr "Sürücü ayarları…"
-
-#~ msgid "Detach"
-#~ msgstr "Ayır"
-
-#~ msgid "Power Off"
-#~ msgstr "Söndür"
-
-#~ msgid "Copy"
-#~ msgstr "Köçür"
-
-#~ msgid "Partitioning"
-#~ msgstr "Bölgülənir"
-
-#~ msgid "Edit Filesystem"
-#~ msgstr "Fayl sistemini redaktə et"
-
-#~ msgid "Edit Partition"
-#~ msgstr "Bölgünü redaktə et"
-
-#~ msgid "_Done"
-#~ msgstr "_Hazırdır"
-
-#~ msgid "_Partition Type"
-#~ msgstr "_Bölgü növü"
-
-#~ msgid "Flags"
-#~ msgstr "Bayraqlar"
-
-#~ msgid "_Hide from Firmware"
-#~ msgstr "Mikroproqramdan _gizlət"
-
-#~ msgid "Encryption Options"
-#~ msgstr "Şifrələmə seçimləri"
-
-#~ msgid "Done"
-#~ msgstr "Hazırdır"
-
-#~ msgid "Name"
-#~ msgstr "Ad"
-
-#~ msgid "Passphrase"
-#~ msgstr "Keçid sözü"
-
-#~ msgid "Open in Files"
-#~ msgstr "\"Fayllar\"da aç"
-
-#~ msgid "Write to Drive"
-#~ msgstr "Sürücüyə yaz"
-
-#~ msgid "Mount Options"
-#~ msgstr "Birləşdirmə seçimləri"
-
-#~ msgid "_Mount at Startup"
-#~ msgstr "Başlanğıcda _birləşdir"
-
-#~ msgid "D_isplay Name"
-#~ msgstr "_Ekran adı"
-
-#~ msgid "Mount _Point"
-#~ msgstr "Birləşdirmə _nöqtəsi"
-
-#~ msgid "R_estore Default Settings"
-#~ msgstr "Varsayılan ayarları bə_rpa et"
-
-#~ msgid "_Restore…"
-#~ msgstr "_Bərpa et…"
-
-#~ msgid "Image"
-#~ msgstr "Təsvir"
-
-#~ msgid "Image Size"
-#~ msgstr "Təsvir ölçüsü"
-
-#~ msgid "_Unlock"
-#~ msgstr "_Kilidi aç"
-
-#~ msgid "Hidden"
-#~ msgstr "Gizli"
-
-#~ msgid "No Device Selected"
-#~ msgstr "Qurğu seçilməyib"
-
-#~ msgid "_New Disk Image…"
-#~ msgstr "_Yeni disk təsviri…"
-
-#~ msgctxt "shortcuts dialog"
-#~ msgid "General"
-#~ msgstr "Ümumi"
-
-#~ msgctxt "shortcuts dialog"
-#~ msgid "Open the application menu"
-#~ msgstr "Tətbiq menyusunu aç"
-
-#~ msgctxt "shortcuts dialog"
-#~ msgid "Quit"
-#~ msgstr "Çıx"
-
-#~ msgctxt "shortcuts dialog"
-#~ msgid "Drive"
-#~ msgstr "Sürücü"
-
-#~ msgctxt "shortcuts dialog"
-#~ msgid "Open the drive menu"
-#~ msgstr "Sürücü menyusunu aç"
-
-#~ msgctxt "shortcuts dialog"
-#~ msgid "Drive settings"
-#~ msgstr "Sürücü ayarları"
-
-#~ msgctxt "shortcuts dialog"
-#~ msgid "Partition"
-#~ msgstr "Bölgü"
-
-#~ msgctxt "shortcuts dialog"
-#~ msgid "Open the volume menu"
-#~ msgstr "Həcm menyusunu aç"
